@@ -8,7 +8,7 @@ keep this file compact. put setup, install, rebuild, and workstation commands in
 
 ## project overview
 
-this repository contains **a.llynx** (`/ə lɪŋks/`), a local multi-provider cli/api proxy.
+this repository contains **a.llynx** (`/æ lɪŋks/`), a local multi-provider cli/api proxy.
 
 current implementation work is centered on the antigravity module. the broader target is support for the most common providers.
 
